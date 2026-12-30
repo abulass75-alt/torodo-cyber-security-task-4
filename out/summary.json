@@ -1,0 +1,13 @@
+{
+  "plan_date": "2026-12-01",
+  "total_findings": 101,
+  "by_priority": {
+    "1": 13,
+    "2": 32,
+    "3": 37,
+    "4": 19
+  },
+  "active_exploited": 8,
+  "internet_exposed": 38,
+  "upgrades_recommended": 92
+}
